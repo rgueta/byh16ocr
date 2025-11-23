@@ -1,0 +1,7 @@
+xtrail_near.jpg  -->   Placa: BXW-895-    falta ultima letra
+xtrail_far.jpg   -->   No texts detected  Lejos, talvez mucha luz
+jetta.jpg        -->   Placa: BXW-897-    falta ultima letra
+gol.jpg          -->   Placa: BFU-926-A    OK
+frontier_up.jpg  -->   Placa: AP-21-037    OK
+frontier_far.jpg -->   No texts detected   Lejos, talvez mucha luz
+frontier_near.jpg -->  Placa: AP-21-037    OK
