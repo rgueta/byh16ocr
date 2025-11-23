@@ -1,0 +1,9 @@
+archivo,placa_detectada,porta_placa,texto_ocr,confianza,estado
+frontier_up.jpg,AP-21-037,Sí,www.nissanbjuana.com.mx AP-21-037 COMERCIO AUTOMOTRIZ POTLAN,0.7264,Placa detectada
+gol_far.jpg,,No,,0.0,Sin placa válida
+jetta.jpg,BXW-897-,Sí,BXW-897- Volkswagen vw-emporio.com.mx Tijuana,0.7408,Placa detectada
+gol.jpg,BFU-926-A,Sí,(664) 634-24-44 al 50 BFU-926-A Volkswagen vw-emporio.com.mx Tijuana,0.7436,Placa detectada
+xtrail_near.jpg,BXW-895-,Sí,nissantijuana.com.mx BXW-895- NISSAN NISSAN JUANA  ENSENADA-TECATE,0.7413,Placa detectada
+frontier_far.jpg,,No,,0.0,Sin placa válida
+frontier_near.jpg,AP-21-037,Sí,www.nissanbjuana.com.mx 1 AP-21-037 NISSAN COMERCIO AUTOMOTRIZ NISSAN,0.7677,Placa detectada
+xtrail_far.jpg,,No,,0.0,Sin placa válida

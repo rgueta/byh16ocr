@@ -8,6 +8,8 @@ from paddleocr import PaddleOCR
 from typing_extensions import Text
 from ultralytics import YOLO
 
+PlacaDetectada = None
+
 # Configurar para evitar problemas de Qt
 os.environ["QT_QPA_PLATFORM"] = "xcb"
 os.environ["DISPLAY"] = ":0"
@@ -16,7 +18,7 @@ os.environ["DISPLAY"] = ":0"
 torch.cuda.is_available = lambda: False
 
 # Cargar imagen de entrada
-image = cv2.imread("./inputs/xtrail_far.jpg")
+image = cv2.imread("./inputs/xtrail_near.jpg")
 
 # Inicializar modelos
 model = YOLO("licensePlate.pt")
@@ -59,7 +61,7 @@ def tienePatron(texts):
 results = model(image)
 # print(results[0].boxes)
 
-PlacaDetectada = None
+
 # Resultados
 for result in results:
     # Filtrar solo las detecciones de clase "placa" (cls == 0)
