@@ -1,0 +1,38 @@
+Se encontraron 6 imágenes para procesar
+Procesando: ./inputs/foto_3_275328.jpg
+
+0: 480x640 1 License_Plate, 315.2ms
+Speed: 11.6ms preprocess, 315.2ms inference, 1.1ms postprocess per image at shape (1, 3, 480, 640)
+Resultado para foto_3_275328.jpg:
+Procesando: ./inputs/foto_4_280206.jpg
+
+0: 480x640 1 License_Plate, 730.8ms
+Speed: 4.8ms preprocess, 730.8ms inference, 1.1ms postprocess per image at shape (1, 3, 480, 640)
+Resultado para foto_4_280206.jpg:
+Procesando: ./inputs/foto_5_496801.jpg
+
+0: 480x640 1 License_Plate, 257.6ms
+Speed: 6.3ms preprocess, 257.6ms inference, 1.2ms postprocess per image at shape (1, 3, 480, 640)
+Resultado para foto_5_496801.jpg:
+Procesando: ./inputs/foto_6_532571.jpg
+
+0: 480x640 2 License_Plates, 195.5ms
+Speed: 5.2ms preprocess, 195.5ms inference, 1.2ms postprocess per image at shape (1, 3, 480, 640)
+Texto detectado en foto_6_532571.jpg: ['AP-21-037', 'COMERCID AUTOMOTRIZ']
+Resultado guardado en: plate_foto_6_532571.jpg
+Resultado para foto_6_532571.jpg: AP-21-037
+Procesando: ./inputs/foto_7_545081.jpg
+
+0: 480x640 2 License_Plates, 283.7ms
+Speed: 2.5ms preprocess, 283.7ms inference, 1.4ms postprocess per image at shape (1, 3, 480, 640)
+Texto detectado en foto_7_545081.jpg: ['AP-21-037', 'COMERCIO AUTOMOTRIZ']
+Resultado guardado en: plate_foto_7_545081.jpg
+Resultado para foto_7_545081.jpg: AP-21-037
+Procesando: ./inputs/foto_8_564030.jpg
+
+0: 480x640 1 License_Plate, 227.5ms
+Speed: 34.7ms preprocess, 227.5ms inference, 0.9ms postprocess per image at shape (1, 3, 480, 640)
+Resultado para foto_8_564030.jpg:
+
+Procesamiento completado. Resultados guardados en: ./results.csv
+Total de imágenes procesadas: 6

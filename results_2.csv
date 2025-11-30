@@ -1,0 +1,7 @@
+archivo,placa_detectada,porta_placa,texto_ocr,confianza,estado
+foto_3_275328.jpg,,No,,0.0,Sin placa válida
+foto_4_280206.jpg,,No,,0.0,Sin placa válida
+foto_5_496801.jpg,,No,,0.0,Sin placa válida
+foto_6_532571.jpg,AP-21-037,No,AP-21-037 COMERCID AUTOMOTRIZ,0.7231,Placa detectada
+foto_7_545081.jpg,AP-21-037,No,AP-21-037 COMERCIO AUTOMOTRIZ,0.7248,Placa detectada
+foto_8_564030.jpg,,No,,0.0,Sin placa válida
