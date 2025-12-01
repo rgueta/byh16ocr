@@ -1,0 +1,6 @@
+archivo,placa_detectada,porta_placa,texto_ocr,confianza,estado
+IMG_0002.jpg,AP-21-037,No,AP-21-037,0.7239,Placa detectada
+IMG_0003.jpg,,No,81FFZ3,0.7512,Sin placa válida
+IMG_0005.jpg,,No,,0.0,Sin placa válida
+IMG_0006.jpg,,No,,0.0,Sin placa válida
+IMG_0008.jpg,,No,BVB-558,0.704,Sin placa válida
