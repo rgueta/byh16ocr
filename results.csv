@@ -1,5 +1,0 @@
-archivo,placa_detectada,porta_placa,texto_ocr,confianza,estado
-frontier.jpg,AP-21-037,No,AP-21-037,0.7399,Placa detectada
-gol.jpg,,No,BFU-926,0.7153,Sin placa válida
-jetta.jpg,BXW-897-A,No,BXW-897-A,0.7552,Placa detectada
-xtrail.jpg,,Sí,BXW-895 NISSAN,0.719,Sin placa válida
