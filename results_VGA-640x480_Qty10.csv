@@ -1,0 +1,5 @@
+archivo,placa_detectada,porta_placa,texto_ocr,confianza,estado
+gol.jpg,,No,BFU-926,0.7405,Sin placa válida
+jetta.jpg,BXW-897-A,No,BXW-897-A,0.7368,Placa detectada
+xtrail.jpg,,No,,0.0,Sin placa válida
+frontier.jpg,,No,M0-12,0.754,Sin placa válida

@@ -1,0 +1,5 @@
+archivo,placa_detectada,porta_placa,texto_ocr,confianza,estado
+frontier.jpg,,No,,0.0,Sin placa válida
+gol.jpg,BFU-926-,No,BFU-926-,0.7124,Placa detectada
+strail2.jpg,,No,,0.0,Sin placa válida
+xtrail1.jpg,,No,,0.0,Sin placa válida

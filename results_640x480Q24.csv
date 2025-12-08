@@ -1,0 +1,5 @@
+archivo,placa_detectada,porta_placa,texto_ocr,confianza,estado
+angel.jpg,,No,,0.7068,Sin placa válida
+gol.jpg,,No,,0.0,Sin placa válida
+moto.jpg,,No,,0.0,Sin placa válida
+xtrail.jpg,,No,,0.0,Sin placa válida

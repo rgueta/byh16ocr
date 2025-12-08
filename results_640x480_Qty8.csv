@@ -1,0 +1,5 @@
+archivo,placa_detectada,porta_placa,texto_ocr,confianza,estado
+IMG_0001.jpg,,No,,0.0,Sin placa válida
+IMG_0002.jpg,,No,,0.0,Sin placa válida
+IMG_0003.jpg,,No,BFU- 926,0.7447,Sin placa válida
+IMG_0004.jpg,BXW-897-,No,BXW-897-,0.7097,Placa detectada
