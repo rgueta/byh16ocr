@@ -1,0 +1,8 @@
+archivo,placa_detectada,porta_placa,texto_ocr,confianza,estado
+e15.jpg,BVB-558-A,No,BVB-558-A,0.7335,Placa detectada
+e16.jpg,ARN-279-,No,ARN-279-,0.7235,Placa detectada
+frontier.jpg,AP-21-037,No,AP-21-037,0.7445,Placa detectada
+gol.jpg,BFU-926-,No,BFU-926-,0.7455,Placa detectada
+jetta.jpg,BXW-897-,No,TuanG BXW-897-,0.7321,Placa detectada
+moto.jpg,,No,81FFZ3,0.7358,Sin placa válida
+xtrail.jpg,BXW-895-,Sí,nissantijuana.com.mx BXW-895- NISSAN 1F,0.7118,Placa detectada

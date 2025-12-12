@@ -1,0 +1,6 @@
+archivo,placa_detectada,porta_placa,texto_ocr,confianza,estado
+e15.jpg,BVB-558-,No,BVB-558-,0.7147,Placa detectada
+e16.jpg,ARN-279-,No,ARN-279- 900 9000,0.7564,Placa detectada
+frontier.jpg,AP-21-037,No,AP-21-037 COMERCIO AUTOMOTRIZ,0.7608,Placa detectada
+gol.jpg,,Sí,BFU-926 Tijuana,0.7073,Sin placa válida
+moto.jpg,,No,,0.0,Sin placa válida

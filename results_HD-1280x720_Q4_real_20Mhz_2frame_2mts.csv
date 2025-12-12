@@ -1,0 +1,5 @@
+archivo,placa_detectada,porta_placa,texto_ocr,confianza,estado
+moto.jpg,,No,,0.0,Sin placa válida
+e15.jpg,BVB-558-A,No,7o0m-200m BVB-558-A,0.77,Placa detectada
+e16.jpg,ARN-279-,No,900 9000 ARN-279-,0.7781,Placa detectada
+frontier.jpg,AP-21-037,Sí,www.nissantjuana.com.mx AP-21-037 COMERCIO AUTOMOTRIZ 2OAR,0.7938,Placa detectada

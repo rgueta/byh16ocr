@@ -1,0 +1,7 @@
+archivo,placa_detectada,porta_placa,texto_ocr,confianza,estado
+e15.jpg,BVB-558-A,No,BVB-558-A,0.7379,Placa detectada
+e16.jpg,ARN-279-,No,ARN-279-,0.7123,Placa detectada
+gol.jpg,,No,,0.0,Sin placa válida
+moto.jpg,,No,81FFZ3,0.7448,Sin placa válida
+versa.jpg,CAU-093-,No,CAU-093-,0.733,Placa detectada
+xtrail.jpg,AP-21-037,No,AP-21-037 COMERCIO AUTOMOTRIZ,0.7555,Placa detectada

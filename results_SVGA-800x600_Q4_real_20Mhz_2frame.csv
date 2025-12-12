@@ -1,0 +1,5 @@
+archivo,placa_detectada,porta_placa,texto_ocr,confianza,estado
+e15.jpg,,No,3VB-558-A,0.7126,Sin placa válida
+e16.jpg,,No,ARN-279,0.7236,Sin placa válida
+frontier.jpg,,No,1E0-12-3,0.7474,Sin placa válida
+moto.jpg,,No,81IEE2,0.7531,Sin placa válida

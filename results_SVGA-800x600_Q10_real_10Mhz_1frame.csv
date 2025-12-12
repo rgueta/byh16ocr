@@ -1,0 +1,6 @@
+archivo,placa_detectada,porta_placa,texto_ocr,confianza,estado
+e15.jpg,,No,,0.0,Sin placa válida
+e16.jpg,,No,3-617-N9V,0.7079,Sin placa válida
+frontier.jpg,,No,,0.0,Sin placa válida
+moto.jpg,,No,81FFZ3,0.7485,Sin placa válida
+versa.jpg,LAU-093-A,No,LAU-093-A,0.7224,Placa detectada
