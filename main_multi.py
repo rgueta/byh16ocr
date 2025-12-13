@@ -38,20 +38,60 @@ def save_detection_result(img, filename):
 
 
 def esPortaPlaca(texto):
-    coinsidencias = ["ensenada", "tijuana", "juana", "nissan", "ford", "volkwagen"]
+    coinsidencias = [
+        "ensenada",
+        "tijuana",
+        "mexicali",
+        "tecate",
+        "rosarito",
+        "baja california",
+        "b.c.",
+        "b.c",
+        "bc",
+        "nissan",
+        "toyota",
+        "ford",
+        "chevrolet",
+        "volkswagen",
+        "honda",
+        "mazda",
+        "kia",
+        "hyundai",
+        "bmw",
+        "mercedes",
+        "dealer",
+        "concesionario",
+        "auto",
+        "motors",
+        "el mejor",
+        "la mejor",
+        "precio",
+        "calidad",
+        "seguro",
+        "clasico",
+    ]
     for item in coinsidencias:
         if item in texto.lower():
             return True
+
     return False
 
 
 def tienePatron(texts):
     patterns = [
-        r"^[A-Z]{3}-\d{3}-[A-Z]$",  # ABC-123-A
-        r"^[A-Z]{3}-\d{3}-$",  # ABC-123-
-        r"^[A-Z]{2}-\d{2}-\d{3}$",  # AB-12-123
-        r"^[A-Z][0-9]{3}[A-Z]$",  # Moto
+        r"^[A-Z]{3}-?\d{3}-?[A-Z]$",  # ABC-123-A (nuevo formato)
+        r"^[A-Z]{3}-?\d{3}-$",  # ABC-123-
+        r"^[A-Z]{3}-?\d{3}$",  # ABC-123 (viejos formatos)
+        r"^[A-Z]{2}-?\d{2}-?\d{3}$",  # AB-12-123 (viejos formatos)
+        r"^\d{2}[A-Z]{3}?\d{1}$",  # Moto (12ABC3)
+        r"^\d{3}-[A-Z]{3}$",  # Vehículos federales: 123-ABC
+        r"^[A-Z]{2}-?\d{2}-?\d{3}$",  # Otros estados mexicanos: AB-12-345
+        r"^[A-Z]{2}-?\d{3}$",  # Placas especiales: CD-123 (Cuerpo Diplomático)
+        r"^PR-?\d{3}-[A-Z]{2}$",  # Placas de prueba: PR-123-AB
     ]
+
+    # # Limpiar el texto (quitar espacios, puntos innecesarios)
+    # texto_limpio = re.sub(r"[^A-Z0-9\-]", "", texts)
 
     for text in texts:
         for p in patterns:
